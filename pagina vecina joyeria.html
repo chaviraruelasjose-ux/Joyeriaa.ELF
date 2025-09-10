@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyería Elegancia</title>
+  <style>
+    /* Estilos generales */
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(45deg, #b8860b, #ffd700);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .producto {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .producto:hover {
+      transform: scale(1.05);
+    }
+
+    .producto img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .producto h3 {
+      margin: 10px;
+      color: #b8860b;
+    }
+
+    .producto p {
+      margin: 10px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    .contacto {
+      background: #f9f9f9;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 20px;
+      transition: background 0.3s;
+    }
+
+    .btn-whatsapp:hover {
+      background: #1ebe5a;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Joyería Elegancia</h1>
+    <nav>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="productos" class="productos">
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1603575448360-3a29e73c53d6" alt="Pulsera de oro">
+      <h3>Pulsera de Oro</h3>
+      <p>Elegante y moderna, ideal para cualquier ocasión.</p>
+    </div>
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1589987607627-3df3e8e2af39" alt="Cadena de oro">
+      <h3>Cadena de Oro</h3>
+      <p>Cadena clásica con estilo atemporal.</p>
+    </div>
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1617037131766-2a7a5a1c24a0" alt="Aretes">
+      <h3>Aretes de Lujo</h3>
+      <p>Un toque de brillo único para cada look.</p>
+    </div>
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1600718374867-52cb1a4e6531" alt="Esclava">
+      <h3>Esclava Dorada</h3>
+      <p>Fina artesanía en cada detalle.</p>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <p>¿Quieres comprar o pedir más información? Escríbenos directo a WhatsApp:</p>
+    <a class="btn-whatsapp" href="https://wa.me/521234567890" target="_blank">💬 Chatear en WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Joyería Elegancia - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
